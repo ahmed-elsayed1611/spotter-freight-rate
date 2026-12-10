@@ -1,0 +1,5 @@
+,MAPE_all_%,MAPE_clean_%,MAE_clean_$,bias_clean_%
+baseline,6.757,3.794,82.187,-0.841
+lightgbm,4.827,1.842,44.6,-0.045
+ridge,5.07,2.037,48.88,1.241
+blend,4.733,1.72,41.851,0.603

@@ -1,6 +1,6 @@
 # Freight Rate Prediction — Spotter ML Assessment Report
 
-*Repository: https://github.com/ahmed-elsayed1611/spotter-freight-rate. An AI assistant was used for code suggestions; modelling decisions and analysis are my own.*
+*Repository: https://github.com/ahmed-elsayed1611/spotter-freight-rate. Code written with Claude's help; the analysis and modelling decisions are my own.*
 
 ## Summary
 

@@ -76,4 +76,4 @@ Fixed load Lexington → Fort Wayne, 360 mi, Dry Van, 32,000 lb. The input file 
 
 ## Note on tools
 
-An AI assistant was used for code suggestions; modelling decisions and analysis are my own.
+Code written with Claude's help; the analysis and modelling decisions are my own.

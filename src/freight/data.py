@@ -1,5 +1,4 @@
 """Loading and basic derived columns."""
-import numpy as np
 import pandas as pd
 from .config import DISTANCE_BANDS
 

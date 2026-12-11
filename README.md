@@ -73,7 +73,3 @@ Fixed load Lexington → Fort Wayne, 360 mi, Dry Van, 32,000 lb. The input file 
 - Nov–Dec dates are beyond the training range; the seasonal signal is extrapolated from late October.
 - 12% of Nov–Dec loads touch one of 8 cities never seen in training (handled through coordinates, ≈+0.6 points error).
 - If Nov–Dec contains the same entry errors as training, the measured error on all rows will be ≈5% regardless of model.
-
-## Note on tools
-
-Code was written with help from an AI assistant; the analysis and modelling decisions are my own.

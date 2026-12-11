@@ -1,5 +1,7 @@
 # Freight Rate Prediction — Spotter ML Assessment
 
+**Video walkthrough (Loom):** https://www.loom.com/share/8b5c709fb2c5438abb77df096668fe01
+
 Predict `posted_rate` (USD) for truckload freight from route, distance, equipment, weight, date and two market signals.
 
 | Model (out-of-time test: train Jan–Sep, test October) | MAPE clean | MAE clean | MAPE all rows |

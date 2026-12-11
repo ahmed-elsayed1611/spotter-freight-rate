@@ -4,3 +4,4 @@ __pycache__/
 *.pyc
 data/*.csv
 outputs/nb_*
+reports/report.html

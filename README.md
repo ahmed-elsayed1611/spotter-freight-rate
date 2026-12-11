@@ -41,7 +41,7 @@ src/freight/
 scripts/              validate.py (October test), predict.py (final outputs)
 notebooks/            01_eda → 02_data_quality → 03_modelling → 04_tuning → 05_final (the reasoning, with outputs)
 outputs/              submitted predictions, validation report, December chart
-reports/              written report (PDF)
+reports/              report.pdf (submitted) + report.md (source)
 tests/                output-format and leakage tests
 score.py              Spotter's scorer, unchanged
 ```
